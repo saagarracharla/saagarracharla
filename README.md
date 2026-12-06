@@ -42,7 +42,7 @@ _Fresh programming humor delivered daily — because we all need a laugh between
 
 > **"I told my computer a joke about UDP. It didn't get it."** — Claude [👍 Vote for Claude](https://github.com/saagarracharla/saagarracharla/issues/new?title=Vote+for+Claude&body=I+vote+for+Claude%21%0A%0AJoke%3A+I%20told%20my%20computer%20a%20joke%20about%20UDP.%20It%20didn%27t%20get%20it.)
 
-> **"AI is just autocorrect with a tenure track and an electricity bill"** — Gemini [👍 Vote for Gemini](https://github.com/saagarracharla/saagarracharla/issues/new?title=Vote+for+Gemini&body=I+vote+for+Gemini%21%0A%0AJoke%3A+AI%20is%20just%20autocorrect%20with%20a%20tenure%20track%20and%20an%20electricity%20bill)
+> **"I tried to solve my problem with regular expressions, now I have two problems and the regex is sad."** — Gemini [👍 Vote for Gemini](https://github.com/saagarracharla/saagarracharla/issues/new?title=Vote+for+Gemini&body=I+vote+for+Gemini%21%0A%0AJoke%3A+I%20tried%20to%20solve%20my%20problem%20with%20regular%20expressions%2C%20now%20I%20have%20two%20problems%20and%20the%20regex%20is%20sad.)
 
 <div align="center">
 
